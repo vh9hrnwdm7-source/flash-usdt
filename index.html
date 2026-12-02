@@ -1,0 +1,1964 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlashGRID | — The Industry-Leading Crypto Flash Software</title>
+<meta name="description" content="FlashGRID — Industry-leading crypto flash software for Windows, Android & iOS. Flash USDT, BTC, ETH & BNB instantly. 99.9% success rate, 24/7 support. Trusted by 75,000+ users worldwide.">
+<meta name="keywords" content="flash USDT, flash BTC, flash ETH, flash BNB, crypto flash software, USDT flasher, Bitcoin flash, Tether flash, flash transaction, crypto tool, flashcoin, USDT TRC20, ERC20, BEP20, flash wallet, USDT flasher, BTC flasher, ETH flasher, BNB flasher, multi-coin flasher, crypto flash software, bitcoin flash tool, ethereum flasher, binance coin flasher, TRC20 flash, BEP20 flash, ERC20 flash, crypto transaction tool, flash wallet, instant crypto transfer, download flash usdt android app, flash usdt app apk, android crypto flasher app, download flash usdt software, flash usdt windows software, flash usdt mac download, flash usdt linux software, crypto flash tool download, blockchain flash tool, flash usdt mobile app, Flash USDT Explained, What You Need to Know Before Using It, How Flash USDT Works, A Complete Technical Overview, Flash USDT vs Real USDT, Understanding the Key Differences, Is Flash USDT Legal, Risks and Regulations You Should Know, Flash USDT Software, How It Functions and Why It's Controversial, The Truth About Flash USDT, Scams, Risks, and Red Flags,
+
+<meta name="google-site-verification" content="ekbKjJ73dF3iGf98f6p9cgB6Fr__KUV_p0gEqQXyaFk">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="canonical" href="https://flashgrid.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flashgrid.app/">
+<meta property="og:title" content="FlashGRID | Multi-Coin Flash Software — USDT, BTC,
+  ETH & BNB">
+<meta name="twitter:title" content="FlashGRID | Multi-Coin Flash Software 2026">
+<meta name="twitter:description" content="Flash USDT, BTC, ETH & BNB instantly. 99.9% success rate, 24/7 support.">
+<meta name="twitter:image" content="https://flashgrid.app/og-image.png">
+<link rel="alternate" hreflang="en" href="https://flashgrid.app/">
+<link rel="alternate" hreflang="es" href="https://flashgrid.app/">
+<link rel="alternate" hreflang="fr" href="https://flashgrid.app/">
+<link rel="alternate" hreflang="x-default" href="https://flashgrid.app/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"FlashGRID",
+  "operatingSystem":"Windows, Android",
+  "applicationCategory":"FinanceApplication",
+  "offers":{"@type":"Offer","price":"20","priceCurrency":"USD"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"3850"}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+/* ============================================
+   DESIGN TOKENS
+   ============================================ */
+:root {
+  --bg-primary: #06090f;
+  --bg-secondary: #0b1120;
+  --bg-tertiary: #111827;
+  --bg-elevated: #1a2332;
+  --glass-bg: rgba(11,17,32,0.55);
+  --glass-border: rgba(255,255,255,0.06);
+  --glass-blur: 24px;
+  --accent: #e91e8c;
+  --accent-light: #f472b6;
+  --accent-dark: #be185d;
+  --accent-glow: rgba(233,30,140,0.15);
+  --accent-gradient: linear-gradient(135deg, #e91e8c, #a855f7);
+  --accent-gradient-h: linear-gradient(90deg, #e91e8c, #a855f7);
+  --green: #10b981;
+  --green-light: #34d399;
+  --gold: #f59e0b;
+  --red: #ef4444;
+  --text-1: #f1f5f9;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
+  --border: rgba(148,163,184,0.08);
+  --border-hover: rgba(233,30,140,0.3);
+  --usdt: #26a17b;
+  --btc: #f7931a;
+  --eth: #627eea;
+  --bnb: #f3ba2f;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.3);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.35);
+  --shadow-glow: 0 0 40px rgba(233,30,140,0.08);
+  --transition: 250ms cubic-bezier(0.4,0,0.2,1);
+  --transition-slow: 400ms cubic-bezier(0.4,0,0.2,1);
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-1);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul, ol { list-style: none; }
+button { cursor: pointer; border: none; background: none; font: inherit; color: inherit; }
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading); font-weight: 600; line-height: 1.2; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 96px 0; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.section-desc {
+  font-size: 17px;
+  color: var(--text-2);
+  max-width: 600px;
+  line-height: 1.7;
+}
+.section-head { text-align: center; margin-bottom: 56px; }
+.section-head .section-desc { margin: 0 auto; }
+
+/* ============================================
+   GLASS MORPHISM
+   ============================================ */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+.glass:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 15px;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--accent-gradient);
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(233,30,140,0.3);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(233,30,140,0.4);
+}
+.btn-outline {
+  border: 1px solid var(--border);
+  color: var(--text-1);
+  background: transparent;
+}
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent-light);
+  background: var(--accent-glow);
+}
+.btn-sm { padding: 8px 20px; font-size: 14px; }
+.btn-lg { padding: 16px 36px; font-size: 17px; }
+
+/* ============================================
+   HEADER
+   ============================================ */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  transition: all var(--transition-slow);
+  background: transparent;
+}
+.header.scrolled {
+  background: rgba(6,9,15,0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--accent-gradient);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-2);
+  transition: color var(--transition);
+}
+.nav-links a:hover { color: var(--text-1); }
+.nav-cta { display: flex; align-items: center; gap: 12px; }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 28px;
+  cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  height: 2px;
+  background: var(--text-1);
+  border-radius: 2px;
+  transition: all var(--transition);
+}
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: 72px; left: 0; right: 0; bottom: 0;
+  background: rgba(6,9,15,0.95);
+  backdrop-filter: blur(20px);
+  z-index: 199;
+  padding: 32px 24px;
+  flex-direction: column;
+  gap: 8px;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav a {
+  display: block;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-2);
+  border-bottom: 1px solid var(--border);
+}
+.mobile-nav a:hover { color: var(--text-1); }
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 72px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px; height: 800px;
+  background: radial-gradient(circle, rgba(233,30,140,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  position: relative;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: var(--accent-glow);
+  border: 1px solid rgba(233,30,140,0.2);
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-light);
+  margin-bottom: 24px;
+}
+.hero-badge .dot {
+  width: 6px; height: 6px;
+  background: var(--green);
+  border-radius: 50%;
+  animation: pulse-dot 2s infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.hero h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+}
+.hero h1 em {
+  font-style: normal;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-desc {
+  font-size: 18px;
+  color: var(--text-2);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  max-width: 520px;
+}
+.hero-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.hero-stats {
+  display: flex;
+  gap: 40px;
+}
+.hero-stat-num {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-1);
+}
+.hero-stat-label {
+  font-size: 13px;
+  color: var(--text-3);
+  margin-top: 2px;
+}
+.hero-panel {
+  position: relative;
+}
+.terminal-card {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-lg);
+}
+.terminal-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border);
+}
+.terminal-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+}
+.terminal-dot.r { background: #ef4444; }
+.terminal-dot.y { background: #f59e0b; }
+.terminal-dot.g { background: #10b981; }
+.terminal-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-3);
+  margin-left: 8px;
+}
+.terminal-body {
+  padding: 24px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text-2);
+  min-height: 260px;
+}
+.terminal-line { margin-bottom: 4px; }
+.terminal-line .prompt { color: var(--accent-light); }
+.terminal-line .cmd { color: var(--green-light); }
+.terminal-line .val { color: var(--gold); }
+.terminal-line .ok { color: var(--green); }
+.coin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+.coin-tile {
+  padding: 14px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.coin-icon {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+.coin-icon.usdt { background: var(--usdt); }
+.coin-icon.btc { background: var(--btc); }
+.coin-icon.eth { background: var(--eth); }
+.coin-icon.bnb { background: var(--bnb); }
+.coin-name { font-weight: 600; font-size: 14px; }
+.coin-status { font-size: 11px; color: var(--green); }
+
+/* ============================================
+   TRUST BAR
+   ============================================ */
+.trust-bar {
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+.trust-bar p {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 24px;
+}
+.trust-marquee {
+  display: flex;
+  gap: 48px;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+.trust-marquee span {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-3);
+  opacity: 0.4;
+  white-space: nowrap;
+  transition: opacity var(--transition);
+}
+.trust-marquee span:hover { opacity: 0.8; }
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============================================
+   FEATURES (BENTO GRID)
+   ============================================ */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.feat-card {
+  padding: 32px 28px;
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  transition: all var(--transition);
+}
+.feat-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow);
+}
+.feat-card.span-2 { grid-column: span 2; }
+.feat-icon {
+  width: 48px; height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--accent-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+.feat-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.feat-card p {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.7;
+}
+
+/* ============================================
+   HOW IT WORKS
+   ============================================ */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  position: relative;
+}
+.steps::before {
+  content: '';
+  position: absolute;
+  top: 36px;
+  left: calc(16.66% + 16px);
+  right: calc(16.66% + 16px);
+  height: 2px;
+  background: var(--accent-gradient-h);
+  opacity: 0.3;
+}
+.step {
+  text-align: center;
+  position: relative;
+}
+.step-num {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  background: var(--accent-glow);
+  border: 2px solid rgba(233,30,140,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-light);
+  margin: 0 auto 20px;
+  position: relative;
+  z-index: 1;
+}
+.step h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.step p {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+/* ============================================
+   PRODUCTS
+   ============================================ */
+.product-flagship {
+  padding: 40px;
+  border-radius: var(--radius-xl);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+.product-flagship::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent-gradient-h);
+}
+.badge-popular {
+  display: inline-flex;
+  padding: 4px 12px;
+  background: var(--accent-glow);
+  border: 1px solid rgba(233,30,140,0.2);
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.product-flagship h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+.product-flagship .desc {
+  font-size: 15px;
+  color: var(--text-2);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.product-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.product-features li {
+  font-size: 14px;
+  color: var(--text-2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.product-features li::before {
+  content: '✓';
+  color: var(--green);
+  font-weight: 700;
+  font-size: 13px;
+}
+.coin-badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.coin-badge {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+.coin-badge.usdt { background: var(--usdt); }
+.coin-badge.btc { background: var(--btc); }
+.coin-badge.eth { background: var(--eth); }
+.coin-badge.bnb { background: var(--bnb); }
+.product-price {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: var(--text-2);
+  margin-bottom: 20px;
+}
+.product-price strong {
+  font-size: 22px;
+  color: var(--text-1);
+}
+
+.singles-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.single-card {
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  text-align: center;
+  transition: all var(--transition);
+}
+.single-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+}
+.single-card .coin-icon {
+  width: 48px; height: 48px;
+  font-size: 18px;
+  margin: 0 auto 16px;
+}
+.single-card h4 { font-size: 18px; margin-bottom: 8px; }
+.single-card .price {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.single-card .price span {
+  font-size: 14px;
+  color: var(--text-3);
+  font-weight: 400;
+}
+.single-card .instant-delivery {
+  margin: -8px 0 16px;
+  color: var(--green-light);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ============================================
+   LIVE COUNTER
+   ============================================ */
+.counter-section {
+  position: relative;
+  padding: 80px 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.counter-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(233,30,140,0.05) 0%, transparent 70%);
+}
+.counter-content {
+  text-align: center;
+  position: relative;
+}
+.counter-number {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 700;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.counter-label {
+  font-size: 18px;
+  color: var(--text-2);
+}
+.counter-sub {
+  font-size: 14px;
+  color: var(--text-3);
+  margin-top: 8px;
+}
+
+/* ============================================
+   DOWNLOAD SECTION
+   ============================================ */
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.download-card {
+  padding: 40px 36px;
+  border-radius: var(--radius-xl);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  text-align: center;
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.download-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent-gradient-h);
+}
+.download-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+.download-icon {
+  width: 72px; height: 72px;
+  border-radius: var(--radius-lg);
+  background: var(--accent-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 24px;
+}
+.download-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.download-card .platform {
+  font-size: 14px;
+  color: var(--accent-light);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.download-card .desc {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.7;
+  margin-bottom: 24px;
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.download-specs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+.download-spec {
+  font-size: 12px;
+  color: var(--text-3);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.download-spec .dot {
+  width: 4px; height: 4px;
+  background: var(--green);
+  border-radius: 50%;
+}
+.download-card .btn {
+  width: 100%;
+  justify-content: center;
+  padding: 14px 28px;
+  font-size: 16px;
+}
+@media (max-width: 768px) {
+  .download-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   COMPARISON TABLE
+   ============================================ */
+.comparison-panel {
+  border-radius: var(--radius-xl);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  overflow: hidden;
+}
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.comp-table th, .comp-table td {
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.comp-table thead th {
+  background: var(--bg-tertiary);
+  font-weight: 600;
+  color: var(--text-1);
+}
+.comp-table thead th.highlight {
+  background: var(--accent-glow);
+  color: var(--accent-light);
+}
+.comp-table tbody tr:last-child td { border-bottom: none; }
+.comp-table tbody tr:hover { background: rgba(255,255,255,0.02); }
+.comp-check { color: var(--green); font-weight: 700; }
+.comp-x { color: var(--text-3); }
+
+/* ============================================
+   TESTIMONIALS
+   ============================================ */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.testi-card {
+  min-width: calc(33.333% - 16px);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  flex-shrink: 0;
+}
+.testi-stars {
+  color: var(--gold);
+  font-size: 16px;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+.testi-text {
+  font-size: 15px;
+  color: var(--text-2);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.testi-avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--accent-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--accent-light);
+}
+.testi-name { font-weight: 600; font-size: 14px; }
+.testi-role { font-size: 12px; color: var(--text-3); }
+
+/* ============================================
+   BLOG
+   ============================================ */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.blog-card {
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  overflow: hidden;
+  transition: all var(--transition);
+}
+.blog-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+}
+.blog-thumb {
+  height: 180px;
+  background: linear-gradient(135deg, rgba(233,30,140,0.1), rgba(139,92,246,0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+.blog-body { padding: 24px; }
+.blog-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--accent-glow);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+.blog-card h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.blog-card p {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.blog-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-light);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: gap var(--transition);
+}
+.blog-link:hover { gap: 8px; }
+
+/* VIDEOS */
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.video-card {
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  overflow: hidden;
+  transition: all var(--transition);
+}
+.video-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+}
+.video-embed {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+.video-embed iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+.video-body {
+  padding: 20px 24px;
+}
+.video-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--accent-glow);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+.video-body h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+.video-body p {
+  font-size: 13px;
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+.faq-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color var(--transition);
+}
+.faq-q:hover { color: var(--accent-light); }
+.faq-icon {
+  font-size: 20px;
+  color: var(--text-3);
+  transition: transform var(--transition);
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-slow), padding var(--transition-slow);
+}
+.faq-item.open .faq-a {
+  max-height: 300px;
+  padding-bottom: 20px;
+}
+.faq-a p {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.7;
+}
+.faq-contact {
+  padding: 36px;
+  border-radius: var(--radius-xl);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  text-align: center;
+  position: sticky;
+  top: 100px;
+}
+.faq-contact h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.faq-contact p {
+  font-size: 14px;
+  color: var(--text-2);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+/* ============================================
+   NEWSLETTER CTA
+   ============================================ */
+.cta-section {
+  position: relative;
+  padding: 80px 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.cta-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(233,30,140,0.04) 0%, transparent 60%);
+}
+.cta-content {
+  text-align: center;
+  position: relative;
+}
+.cta-content h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 12px;
+}
+.cta-content p {
+  font-size: 16px;
+  color: var(--text-2);
+  margin-bottom: 32px;
+}
+.cta-form {
+  display: flex;
+  gap: 12px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.cta-input {
+  flex: 1;
+  padding: 14px 20px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-1);
+  font-size: 15px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color var(--transition);
+}
+.cta-input:focus { border-color: var(--accent); }
+.cta-input::placeholder { color: var(--text-3); }
+.cta-social {
+  font-size: 14px;
+  color: var(--text-3);
+  margin-top: 16px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  padding: 64px 0 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 48px;
+}
+.footer-brand p {
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.7;
+  margin-top: 16px;
+  max-width: 300px;
+}
+.footer-col h5 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+  margin-bottom: 16px;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col a {
+  font-size: 14px;
+  color: var(--text-2);
+  transition: color var(--transition);
+}
+.footer-col a:hover { color: var(--text-1); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--text-3);
+}
+.footer-bottom-links { display: flex; gap: 20px; }
+.footer-bottom-links a { color: var(--text-3); transition: color var(--transition); }
+.footer-bottom-links a:hover { color: var(--text-1); }
+
+/* ============================================
+   FLOATING ELEMENTS
+   ============================================ */
+.float-wa {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 100;
+}
+.float-wa a {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  transition: all var(--transition);
+}
+.float-wa a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(37,211,102,0.4);
+}
+.float-wa svg { width: 28px; height: 28px; fill: #fff; }
+.float-top {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  z-index: 100;
+  opacity: 0;
+  transition: all var(--transition);
+  pointer-events: none;
+}
+.float-top.visible {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+.float-top a {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-2);
+  font-size: 18px;
+  transition: all var(--transition);
+}
+.float-top a:hover {
+  color: var(--accent-light);
+  border-color: var(--border-hover);
+}
+
+
+/* ============================================
+   SCROLL REVEAL
+   ============================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: all 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .hero .container { grid-template-columns: 1fr; gap: 40px; }
+  .hero-panel { max-width: 500px; }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .feat-card.span-2 { grid-column: span 2; }
+  .singles-grid { grid-template-columns: repeat(2, 1fr); }
+  .product-flagship { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .faq-layout { grid-template-columns: 1fr; }
+  .faq-contact { position: static; }
+  .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .demo-banner { min-height: 64px; font-size: 11px; line-height: 1.35; }
+  body { padding-top: 0; }
+  body > .header { top: 0; height: 64px; }
+  .header .container { gap: 12px; justify-content: flex-start; }
+  .nav-links, .nav-cta .btn-outline { display: none; }
+  .nav-cta { margin-left: auto; }
+  .hamburger { display: flex; }
+  .mobile-nav { top: 64px; }
+  .section { padding: 64px 0; }
+  .features-grid { grid-template-columns: 1fr; }
+  .feat-card.span-2 { grid-column: span 1; }
+  .steps { grid-template-columns: 1fr; gap: 40px; }
+  .steps::before { display: none; }
+  .singles-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .videos-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+  .cta-form { flex-direction: column; }
+  .hero-stats { gap: 24px; }
+}
+@media (max-width: 480px) {
+  .hero h1 { font-size: 32px; }
+  .hero-desc { font-size: 16px; }
+  .hero-btns { flex-direction: column; }
+  .hero-stats { flex-wrap: wrap; gap: 20px; }
+  .counter-number { font-size: 40px; }
+  .product-flagship { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container">
+    <a href="#" class="logo">
+      <img src="logo.png" alt="FlashGRID" class="logo-img">
+    </a>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#products">Products</a>
+      <a href="#download">Download</a>
+      <a href="#blog">Resources</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#products" class="btn btn-outline btn-sm">View Products</a>
+      <a href="crypto-checkout.html?product=pro-suite" class="btn btn-primary btn-sm">Purchase</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="document.getElementById('mobNav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobNav">
+  <a href="#features" onclick="this.parentElement.classList.remove('open')">Features</a>
+  <a href="#products" onclick="this.parentElement.classList.remove('open')">Products</a>
+  <a href="#download" onclick="this.parentElement.classList.remove('open')">Download</a>
+  <a href="#blog" onclick="this.parentElement.classList.remove('open')">Resources</a>
+  <a href="#faq" onclick="this.parentElement.classList.remove('open')">FAQ</a>
+  <a href="crypto-checkout.html?product=pro-suite" class="btn btn-primary" style="margin-top:16px;text-align:center;justify-content:center;" onclick="this.parentElement.classList.remove('open')">Purchase</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span> 2026 Release — Multi-Coin Support</div>
+      <h1>Flash Crypto<br><em>Instantly.</em> Anywhere.</h1>
+      <p class="hero-desc">FlashGRID is the industry-leading flash software for Windows and Android. Flash USDT, BTC, ETH &amp; BNB with 99.9% success rate. Trusted by 75,000+ professionals worldwide.</p>
+      <div class="hero-btns">
+        <a href="crypto-checkout.html?product=pro-suite" class="btn btn-primary btn-lg">Purchase</a>
+        <a href="#products" class="btn btn-outline btn-lg">View Products</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">75K+</div>
+          <div class="hero-stat-label">Active Users</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">99.9%</div>
+          <div class="hero-stat-label">Success Rate</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">24/7</div>
+          <div class="hero-stat-label">Expert Support</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="terminal-card glass">
+        <div class="terminal-header">
+          <div class="terminal-dot r"></div>
+          <div class="terminal-dot y"></div>
+          <div class="terminal-dot g"></div>
+          <span class="terminal-title">FlashGRID v4.2.1</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line"><span class="prompt">flashgrid@suite</span> <span class="cmd">--status</span></div>
+          <div class="terminal-line"><span class="ok">✓ System online</span></div>
+          <div class="terminal-line"><span class="prompt">flashgrid@suite</span> <span class="cmd">--network check</span></div>
+          <div class="terminal-line"><span class="ok">✓ TRC20</span> <span class="val">Connected</span></div>
+          <div class="terminal-line"><span class="ok">✓ BEP20</span> <span class="val">Connected</span></div>
+          <div class="terminal-line"><span class="ok">✓ ERC20</span> <span class="val">Connected</span></div>
+          <div class="terminal-line"><span class="prompt">flashgrid@suite</span> <span class="cmd">--uptime 99.97%</span></div>
+          <div class="coin-grid">
+            <div class="coin-tile">
+              <div class="coin-icon usdt">₮</div>
+              <div><div class="coin-name">USDT</div><div class="coin-status">● Ready</div></div>
+            </div>
+            <div class="coin-tile">
+              <div class="coin-icon btc">₿</div>
+              <div><div class="coin-name">BTC</div><div class="coin-status">● Ready</div></div>
+            </div>
+            <div class="coin-tile">
+              <div class="coin-icon eth">Ξ</div>
+              <div><div class="coin-name">ETH</div><div class="coin-status">● Ready</div></div>
+            </div>
+            <div class="coin-tile">
+              <div class="coin-icon bnb">B</div>
+              <div><div class="coin-name">BNB</div><div class="coin-status">● Ready</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <p>Trusted by 75,000+ traders across 150+ countries</p>
+  </div>
+  <div class="trust-marquee">
+    <span>FlashGRID</span><span>USDT Flash</span><span>BTC Flash</span><span>ETH Flash</span><span>BNB Flash</span><span>TRC20</span><span>BEP20</span><span>ERC20</span><span>Flash USDT</span><span>Flash BTC</span><span>Flash ETH</span><span>Flash BNB</span><span>FlashGRID</span><span>USDT Flash</span><span>BTC Flash</span><span>ETH Flash</span><span>BNB Flash</span><span>TRC20</span><span>BEP20</span><span>ERC20</span><span>Flash USDT</span><span>Flash BTC</span><span>Flash ETH</span><span>Flash BNB</span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Features</div>
+      <h2 class="section-title">Built for Professionals</h2>
+      <p class="section-desc">Everything you need to flash crypto across multiple networks with maximum speed and reliability.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card span-2 reveal">
+        <div class="feat-icon">⚡</div>
+        <h3>Lightning Fast Transactions</h3>
+        <p>Flash transactions complete in seconds, not minutes. Our optimized infrastructure ensures your crypto flashes arrive instantly across all supported networks.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🔒</div>
+        <h3>Military-Grade Security</h3>
+        <p>AES-256 encryption, regular security audits, and 99.9% uptime guarantee keep your transactions safe.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🌐</div>
+        <h3>Multi-Network Support</h3>
+        <p>Full support for TRC20, BEP20, ERC20, and native blockchain networks for maximum flexibility.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">📊</div>
+        <h3>Real-Time Analytics</h3>
+        <p>Monitor transactions with live dashboards, detailed reports, and comprehensive transaction history at a glance.</p>
+      </div>
+      <div class="feat-card reveal">
+        <div class="feat-icon">🎧</div>
+        <h3>24/7 Expert Support</h3>
+        <p>Dedicated support team available around the clock via live chat and WhatsApp. Priority response for Pro users.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Three Steps to Flash</h2>
+      <p class="section-desc">Get started in minutes with our simple three-step process.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Choose Your Coin</h3>
+        <p>Select USDT, BTC, ETH, or BNB. Each coin has its own optimized flash engine.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h3>Configure &amp; Flash</h3>
+        <p>Set your parameters, select the network (TRC20/BEP20/ERC20), and initiate the flash.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h3>Receive Instantly</h3>
+        <p>Your flash transaction completes in seconds. Track everything in real-time via the dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Products</div>
+      <h2 class="section-title">Choose Your FlashGRID</h2>
+      <p class="section-desc">From single-coin tools to the complete multi-coin suite.</p>
+    </div>
+
+    <!-- Pro Suite -->
+    <div class="product-flagship glass reveal">
+      <div>
+        <span class="badge-popular">Most Popular</span>
+        <h3>FlashGRID Pro Suite</h3>
+        <p class="desc">The complete multi-coin flash package. Flash USDT, BTC, ETH, and BNB from a single dashboard. Includes server files, priority support, and lifetime updates.</p>
+        <ul class="product-features">
+          <li>All 4 coins (USDT, BTC, ETH, BNB)</li>
+          <li>TRC20 + BEP20 + ERC20 networks</li>
+          <li>Real-time analytics dashboard</li>
+          <li>Priority 24/7 support</li>
+          <li>Lifetime updates included</li>
+          <li>No separate server files needed</li>
+        </ul>
+        <div class="coin-badges">
+          <span class="coin-badge usdt">USDT</span>
+          <span class="coin-badge btc">BTC</span>
+          <span class="coin-badge eth">ETH</span>
+          <span class="coin-badge bnb">BNB</span>
+        </div>
+        <a href="crypto-checkout.html?product=pro-suite" class="btn btn-primary">Purchase</a>
+      </div>
+      <div>
+        <div class="terminal-card" style="margin-top:0;">
+          <div class="terminal-header">
+            <div class="terminal-dot r"></div>
+            <div class="terminal-dot y"></div>
+            <div class="terminal-dot g"></div>
+            <span class="terminal-title">pro-suite.dashboard</span>
+          </div>
+          <div class="terminal-body" style="min-height:180px;">
+            <div class="terminal-line"><span class="cmd">flashgrid pro --coins all</span></div>
+            <div class="terminal-line"><span class="ok">✓ USDT</span> <span class="val">TRC20 Active</span></div>
+            <div class="terminal-line"><span class="ok">✓ BTC</span> <span class="val">Flash Ready</span></div>
+            <div class="terminal-line"><span class="ok">✓ ETH</span> <span class="val">ERC20 Active</span></div>
+            <div class="terminal-line"><span class="ok">✓ BNB</span> <span class="val">BEP20 Active</span></div>
+            <div class="terminal-line"><span class="ok">✓ Uptime:</span> <span class="val">99.97%</span></div>
+            <div class="terminal-line"><span class="cmd">flashes today:</span> <span class="val">1,247</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Single Coin Tools -->
+    <div class="singles-grid">
+      <div class="single-card glass reveal">
+        <div class="coin-icon usdt" style="margin:0 auto 16px;">₮</div>
+        <h4>USDT Flasher</h4>
+        <div class="price">$3,900 <span>one-time</span></div>
+        <div class="instant-delivery">Delivery is instant</div>
+        <a href="crypto-checkout.html?product=usdt" class="btn btn-outline btn-sm" style="width:100%;justify-content:center;">Purchase Now</a>
+      </div>
+      <div class="single-card glass reveal">
+        <div class="coin-icon btc" style="margin:0 auto 16px;">₿</div>
+        <h4>BTC Flasher</h4>
+        <div class="price">$3,800 <span>one-time</span></div>
+        <div class="instant-delivery">Delivery is instant</div>
+        <a href="crypto-checkout.html?product=btc" class="btn btn-outline btn-sm" style="width:100%;justify-content:center;">Purchase Now</a>
+      </div>
+      <div class="single-card glass reveal">
+        <div class="coin-icon eth" style="margin:0 auto 16px;">Ξ</div>
+        <h4>ETH Flasher</h4>
+        <div class="price">$3,750 <span>one-time</span></div>
+        <div class="instant-delivery">Delivery is instant</div>
+        <a href="crypto-checkout.html?product=eth" class="btn btn-outline btn-sm" style="width:100%;justify-content:center;">Purchase Now</a>
+      </div>
+      <div class="single-card glass reveal">
+        <div class="coin-icon bnb" style="margin:0 auto 16px;">B</div>
+        <h4>BNB Flasher</h4>
+        <div class="price">$3,700 <span>one-time</span></div>
+        <div class="instant-delivery">Delivery is instant</div>
+        <a href="crypto-checkout.html?product=bnb" class="btn btn-outline btn-sm" style="width:100%;justify-content:center;">Purchase Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE COUNTER -->
+<section class="counter-section" id="counter">
+  <div class="counter-content container">
+    <div class="counter-number" id="txCounter">2,847,391</div>
+    <p class="counter-label">Flash Transactions Processed Worldwide</p>
+    <p class="counter-sub">And counting — every transaction verified on-chain</p>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="section" id="download">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Download</div>
+      <h2 class="section-title">Get FlashGRID</h2>
+      <p class="section-desc">Available on Windows and Android. Choose your platform and start flashing in minutes.</p>
+    </div>
+    <div class="download-grid">
+      <div class="download-card glass reveal">
+        <div class="download-icon">💻</div>
+        <h3>FlashGRID for Windows</h3>
+        <div class="platform">EXE Build — Full Suite</div>
+        <p class="desc">Complete multi-coin flash suite for Windows. Flash USDT, BTC, ETH & BNB with full analytics dashboard and server files included.</p>
+        <div class="download-specs">
+          <span class="download-spec"><span class="dot"></span> Windows 10/11</span>
+          <span class="download-spec"><span class="dot"></span> ~150 MB</span>
+          <span class="download-spec"><span class="dot"></span> v4.2.1</span>
+        </div>
+        <a href="https://mega.nz/file/m44nyAKa#F7GUOdCk6c0EQPjCc0LwN-JtQQCsOCNmZvw1wx9Ujak" target="_blank" class="btn btn-primary">⬇ Download for Windows</a>
+      </div>
+      <div class="download-card glass reveal">
+        <div class="download-icon">📱</div>
+        <h3>FlashGRID for Android</h3>
+        <div class="platform">APK Build — Mobile</div>
+        <p class="desc">Flash on the go with the Android app. Same multi-coin support, optimized for mobile with touch-friendly controls.</p>
+        <div class="download-specs">
+          <span class="download-spec"><span class="dot"></span> Android 8.0+</span>
+          <span class="download-spec"><span class="dot"></span> ~60 MB</span>
+          <span class="download-spec"><span class="dot"></span> v4.2.1</span>
+        </div>
+        <a href="https://mega.nz/file/zg4GHLLJ#RnC3lRCqhcpCJacikC7RtQHF8bYkXGiUad8PlVvTaDg" target="_blank" class="btn btn-primary">⬇ Download APK</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section" id="comparison">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Compare</div>
+      <h2 class="section-title">Pro Suite vs Single-Coin</h2>
+      <p class="section-desc">See which option fits your needs.</p>
+    </div>
+    <div class="comparison-panel glass reveal">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="highlight">Pro Suite</th>
+            <th>Single-Coin</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>USDT Flash</td><td class="comp-check">✓</td><td class="comp-check">✓</td></tr>
+          <tr><td>BTC Flash</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>ETH Flash</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>BNB Flash</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>All-in-One Dashboard</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>Multi-Device License</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>Priority Support</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>Real-Time Analytics</td><td class="comp-check">✓</td><td class="comp-check">✓</td></tr>
+          <tr><td>Lifetime Updates</td><td class="comp-check">✓</td><td class="comp-check">✓</td></tr>
+          <tr><td>Server Files Included</td><td class="comp-check">✓</td><td class="comp-x">—</td></tr>
+          <tr><td>Price</td><td><strong>Custom Quote</strong></td><td>From $3,700</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Testimonials</div>
+      <h2 class="section-title">What Our Users Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card glass">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"FlashGRID Pro Suite changed my workflow completely. The multi-coin support and instant flash capability is unmatched. Worth every penny."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JM</div>
+          <div><div class="testi-name">James Morrison</div><div class="testi-role">Trader, UK</div></div>
+        </div>
+      </div>
+      <div class="testi-card glass">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The real-time analytics dashboard gives me complete visibility. Customer support responded within minutes when I had a setup question."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SK</div>
+          <div><div class="testi-name">Sarah Kim</div><div class="testi-role">Crypto Analyst, Singapore</div></div>
+        </div>
+      </div>
+      <div class="testi-card glass">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I started with the USDT single-coin tool and upgraded to Pro Suite within a week. The difference in speed and reliability is night and day."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MR</div>
+          <div><div class="testi-name">Mohammed Al-Rashid</div><div class="testi-role">Fintech Lead, UAE</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">Resources</div>
+      <h2 class="section-title">Latest from FlashGRID</h2>
+      <p class="section-desc">Guides, tutorials, and updates to help you get the most out of FlashGRID.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card glass reveal">
+        <div class="blog-thumb">📘</div>
+        <div class="blog-body">
+          <span class="blog-tag">Guide</span>
+          <h3>How Flash USDT Works: Complete Technical Overview</h3>
+          <p>Understanding the mechanics behind flash transactions on TRC20, BEP20, and ERC20 networks.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card glass reveal">
+        <div class="blog-thumb">🎓</div>
+        <div class="blog-body">
+          <span class="blog-tag">Tutorial</span>
+          <h3>Setting Up FlashGRID Pro Suite in 5 Minutes</h3>
+          <p>Step-by-step walkthrough for installing and configuring the Pro Suite on Windows or Android.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+      <article class="blog-card glass reveal">
+        <div class="blog-thumb">🔐</div>
+        <div class="blog-body">
+          <span class="blog-tag">Security</span>
+          <h3>Why AES-256 Encryption Matters for Crypto Tools</h3>
+          <p>How FlashGRID protects your transactions with military-grade encryption standards.</p>
+          <a href="#" class="blog-link">Read More →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="section" id="videos" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-label">See It In Action</div>
+      <h2 class="section-title">Demos &amp; Tutorials</h2>
+      <p class="section-desc">Watch FlashGRID in action — see flash transactions, setup guides, and real-world usage.</p>
+    </div>
+    <div class="videos-grid">
+      <div class="video-card glass reveal">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/Neio23OoKCo" title="FlashGRID Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-body">
+          <span class="video-tag">Demo</span>
+          <h3>FlashGRID Full Walkthrough</h3>
+          <p>Complete demo of FlashGRID Pro Suite — flashing USDT, BTC, ETH, and BNB across all networks.</p>
+        </div>
+      </div>
+      <div class="video-card glass reveal">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/q4y2JLJpVu8" title="FlashGRID Tutorial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-body">
+          <span class="video-tag">Tutorial</span>
+          <h3>Setup &amp; First Flash</h3>
+          <p>Step-by-step guide to installing FlashGRID and completing your first flash transaction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="faq-layout">
+      <div>
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title" style="margin-bottom:32px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">What's the difference between Pro Suite and Single-Coin tools?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>Pro Suite includes all 4 coins (USDT, BTC, ETH, BNB) in one dashboard with server files, priority support, and lifetime updates. Single-Coin tools are standalone flashers for one specific cryptocurrency at a lower price point.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Which cryptocurrencies does FlashGRID support?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>FlashGRID supports USDT, BTC, ETH, and BNB across TRC20, BEP20, and ERC20 networks. Pro Suite users have access to all coins and networks simultaneously.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Is FlashGRID safe and secure?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>Yes. We use military-grade AES-256 encryption, conduct regular third-party security audits, and maintain 99.9% uptime with 24/7 monitoring. Your transactions are protected by enterprise-grade security infrastructure.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Do you offer customer support?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>Yes — 24/7 support via live chat and WhatsApp. Pro Suite users receive priority support with faster response times. Our team responds within minutes.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Can I upgrade from Single-Coin to Pro Suite later?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>Absolutely. You can upgrade at any time and only pay the difference. Contact support via live chat or WhatsApp to arrange an upgrade.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">What are the setup requirements?<span class="faq-icon">+</span></div>
+            <div class="faq-a"><p>You'll need VIP72 Proxy and email authentication for secure operation. FlashGRID runs on Windows (desktop) and Android (mobile). No special hardware required.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="faq-contact glass">
+        <h3>Still have questions?</h3>
+        <p>Our support team is available 24/7 via live chat or WhatsApp. We respond within minutes.</p>
+        <a href="https://wa.me/qr/VXJJ7NPB35V3P1" target="_blank" class="btn btn-primary" style="width:100%;justify-content:center;">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER CTA -->
+<section class="cta-section">
+  <div class="cta-content container">
+    <h2>Stay Updated</h2>
+    <p>Get the latest FlashGRID updates, guides, and crypto insights delivered to your inbox.</p>
+    <form class="cta-form" onsubmit="return false;">
+      <input type="email" class="cta-input" placeholder="Enter your email">
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+    <p class="cta-social">Join 8,000+ subscribers. No spam, unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="logo.png" alt="FlashGRID" class="logo-img">
+        </a>
+        <p>The most trusted crypto flash software. Serving professionals worldwide with secure, fast, and reliable flash solutions since 2020.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Product</h5>
+        <ul>
+          <li><a href="#products">Pro Suite</a></li>
+          <li><a href="#products">Single-Coin Tools</a></li>
+          <li><a href="#comparison">Compare Plans</a></li>
+          <li><a href="#features">Features</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="https://wa.me/qr/VXJJ7NPB35V3P1" target="_blank">WhatsApp</a></li>
+          <li><a href="#faq">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 FlashGRID. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="float-wa">
+  <a href="https://wa.me/message/KRJ3P6GKWPXMI1" target="_blank" title="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<!-- BACK TO TOP -->
+<div class="float-top" id="floatTop">
+  <a href="#hero" title="Back to top">↑</a>
+</div>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6ab06327e9134d343e1acb29/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+<script>
+// Header scroll
+window.addEventListener('scroll', function() {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+  document.getElementById('floatTop').classList.toggle('visible', window.scrollY > 500);
+});
+
+// FAQ accordion
+function toggleFaq(el) {
+  var item = el.parentElement;
+  var wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+  if (!wasOpen) item.classList.add('open');
+}
+
+// Chat widget
+
+
+// Scroll reveal
+var revealObserver = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(function(el) { revealObserver.observe(el); });
+
+// Live counter
+var counterStarted = false;
+var counterObserver = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting && !counterStarted) {
+      counterStarted = true;
+      var el = document.getElementById('txCounter');
+      var current = 2847391;
+      function tick() {
+        current += Math.floor(Math.random() * 3) + 1;
+        el.textContent = current.toLocaleString('en-US');
+        setTimeout(tick, 2000 + Math.random() * 3000);
+      }
+      tick();
+    }
+  });
+}, { threshold: 0.3 });
+counterObserver.observe(document.getElementById('counter'));
+
+
+</script>
+</body>
+</html>
